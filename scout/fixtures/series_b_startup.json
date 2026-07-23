@@ -1,0 +1,26 @@
+{
+  "company": "NorthStar AI",
+  "role": "Strategic Finance & BizOps",
+  "stage": "Series B",
+  "headcount": 60,
+  "domain": "AI-powered customer research platform",
+  "domain_fit": "good",
+  "contact": {"name": "Founder", "title": "Co-founder & CEO", "seniority": "founder", "reachable": true},
+  "founder_background": [],
+  "founding_signal": false,
+  "funding": {"last_round_usd": "Unknown", "valuation_usd": "Unknown", "frontier_ai_lab": false, "strong_backing": true},
+  "comp": {"base_min": "Unknown", "base_max": "Unknown", "ote_only": "Unknown"},
+  "location": "Unknown",
+  "source": "demo fixture (anonymized)",
+  "requirements": {
+    "years_required": "Unknown", "junior_language": "Unknown", "requires_mbb": "Unknown",
+    "requires_top20": "Unknown", "requires_named_cert": "Unknown", "healthcare_specific": false,
+    "dtc_consumer_health": false, "technical_bar": "Unknown"
+  },
+  "provenance": [
+    {"field": "headcount", "value": "~60 (Series B)", "source_url": "https://example.com/companies/northstar-ai", "source_type": "crunchbase"},
+    {"field": "stage", "value": "Series B", "source_url": "https://example.com/news/northstar-ai", "source_type": "news"},
+    {"field": "contact", "value": "co-founder/CEO, reachable", "source_url": "https://example.com/northstar-ai/about", "source_type": "company_site"},
+    {"field": "founder_background", "value": "no adverse affiliation found", "source_url": "https://example.com/article/northstar-ai", "source_type": "news"}
+  ]
+}

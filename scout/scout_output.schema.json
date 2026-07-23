@@ -1,0 +1,90 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Job Scout structured output",
+  "description": "Pure extraction from a JD + permitted public sources. Every unknown field is the literal string 'Unknown' (or null for booleans that cannot be determined). Nothing is guessed. This record is consumed by scout/adapter.py, which maps it to Skip-Rule Classifier inputs.",
+  "type": "object",
+  "required": ["company", "role", "stage", "headcount", "domain", "domain_fit",
+               "contact", "founder_background", "founding_signal", "funding",
+               "comp", "location", "source", "requirements", "provenance"],
+  "additionalProperties": false,
+  "properties": {
+    "company": {"type": "string"},
+    "role": {"type": ["string"], "description": "Role title or intercept framing. 'Unknown' if none."},
+    "stage": {"type": "string", "enum": ["Pre-seed", "Seed", "Series A", "Series B", "Series C+", "Late Stage", "Growth", "Unknown"]},
+    "headcount": {"type": ["integer", "string"], "description": "Approximate employee count, or 'Unknown'."},
+    "domain": {"type": "string", "description": "One-line domain description, or 'Unknown'."},
+    "domain_fit": {"type": "string", "enum": ["good", "weak", "wrong", "Unknown"],
+                   "description": "Fit against Kira's transferable clusters (A operator / B customer-success / C digital-experience) and domain-agnostic ops. Judgment, made from the domain. 'Unknown' if domain unknown."},
+    "contact": {
+      "type": "object",
+      "required": ["name", "title", "seniority", "reachable"],
+      "additionalProperties": false,
+      "properties": {
+        "name": {"type": "string"},
+        "title": {"type": "string"},
+        "seniority": {"type": "string", "enum": ["founder", "c-suite", "vp", "director", "head", "lead", "hiring-manager", "hm", "ic", "Unknown"]},
+        "reachable": {"type": ["boolean", "string"], "description": "true if a non-LinkedIn contact path exists (company email pattern, public profile, warm intro). 'Unknown' if undetermined."}
+      }
+    },
+    "founder_background": {
+      "type": ["array", "string"],
+      "description": "List of founder/principal prior affiliations relevant to the ethics screen, from permitted sources. [] = checked, no adverse signal found. 'Unknown' = could not be established from permitted sources (drives Tier-0 HOLD).",
+      "items": {"type": "string"}
+    },
+    "founding_signal": {"type": ["boolean", "string"], "description": "true if the role is a founding / first-X hire. 'Unknown' if undetermined."},
+    "funding": {
+      "type": "object",
+      "required": ["last_round_usd", "valuation_usd", "frontier_ai_lab", "strong_backing"],
+      "additionalProperties": false,
+      "properties": {
+        "last_round_usd": {"type": ["integer", "string"]},
+        "valuation_usd": {"type": ["integer", "string"]},
+        "frontier_ai_lab": {"type": ["boolean", "string"]},
+        "strong_backing": {"type": ["boolean", "string"], "description": "true if a tier-1-adjacent investor (a16z, Sequoia, OpenAI/Anthropic funds, YC + top multistage) is on the cap table per public sources."}
+      }
+    },
+    "comp": {
+      "type": "object",
+      "required": ["base_min", "base_max", "ote_only"],
+      "additionalProperties": false,
+      "properties": {
+        "base_min": {"type": ["integer", "string"]},
+        "base_max": {"type": ["integer", "string"]},
+        "ote_only": {"type": ["boolean", "string"]}
+      }
+    },
+    "location": {"type": "string"},
+    "source": {"type": "string", "description": "Where the lead/JD was found."},
+    "requirements": {
+      "type": "object",
+      "description": "JD-derived role signals. 'Unknown' when no JD text is available (the tracker stores none for some rows).",
+      "required": ["years_required", "junior_language", "requires_mbb", "requires_top20", "requires_named_cert", "healthcare_specific", "dtc_consumer_health", "technical_bar"],
+      "additionalProperties": false,
+      "properties": {
+        "years_required": {"description": "{min,max} object, or 'Unknown'."},
+        "junior_language": {"type": ["boolean", "string"], "description": "JD uses assist/support/coordinate framing."},
+        "requires_mbb": {"type": ["boolean", "string"]},
+        "requires_top20": {"type": ["boolean", "string"]},
+        "requires_named_cert": {"type": ["boolean", "string"]},
+        "healthcare_specific": {"type": ["boolean", "string"]},
+        "dtc_consumer_health": {"type": ["boolean", "string"]},
+        "technical_bar": {"type": ["boolean", "string"]}
+      }
+    },
+    "provenance": {
+      "type": "array",
+      "description": "Audit trail: one entry per field-source used. Required by the no-fabrication rule and by the permitted-source guard.",
+      "items": {
+        "type": "object",
+        "required": ["field", "value", "source_url", "source_type"],
+        "additionalProperties": false,
+        "properties": {
+          "field": {"type": "string"},
+          "value": {"type": "string"},
+          "source_url": {"type": "string"},
+          "source_type": {"type": "string", "enum": ["crunchbase", "company_site", "yc_directory", "news", "press_release", "linkedin_company_page", "podcast_or_writing", "job_post", "other"]}
+        }
+      }
+    }
+  }
+}

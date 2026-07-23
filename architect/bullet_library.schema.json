@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CV bullet library + canonical blocks",
+  "description": "The verified source content for Type C. Canonical blocks are atomic resume entries rendered whole, in order. Free bullets are selected per JD/cluster. Every metric must match the master record (Linter pass 5). This file is the single source the CV Architect draws from; it is NOT generated.",
+  "type": "object",
+  "required": ["summary", "contact", "canonical_blocks", "tools", "rules"],
+  "properties": {
+    "seed": {"type": "boolean", "description": "true = placeholder content for pipeline validation only, NOT the real CV. Replace with the master context summary."},
+    "summary": {"type": "string"},
+    "contact": {"type": "object", "properties": {"links": {"type": "array", "items": {"type": "object", "required": ["label", "url"]}}}},
+    "canonical_blocks": {
+      "type": "object",
+      "description": "Keyed by company. Each is an atomic entry. Four canonical company blocks required.",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["company", "role", "bullets", "atomic"],
+        "properties": {
+          "company": {"type": "string"},
+          "role": {"type": "string"},
+          "bullets": {"type": "array", "items": {"type": "string", "maxLength": 210}},
+          "atomic": {"type": "boolean", "description": "rendered whole, never partially dropped"},
+          "claim": {"type": "string", "enum": ["gen", "ops", "none"], "description": "two-claims bucket; gen and agentic are never fused"}
+        }
+      }
+    },
+    "free_bullets": {"type": "array", "items": {"type": "object", "required": ["text", "clusters"], "properties": {"text": {"type": "string", "maxLength": 210}, "clusters": {"type": "array"}, "claim": {"type": "string"}}}},
+    "tools": {"type": "array", "minItems": 4, "maxItems": 4},
+    "rules": {"type": "object", "description": "Encoded invariants the Architect must honor."}
+  }
+}

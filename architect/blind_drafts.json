@@ -1,0 +1,8 @@
+[
+  {"company": "Pike Labs", "contact_name": "AJ", "cluster": "A", "blind": true,
+   "text": "Hi AJ, saw the Strategy and Ops Lead role. I built the full operating system at a consumer AI company as the first ops hire, with 100+ multi-location operator accounts on a two-sided marketplace before that. Would love to connect."},
+  {"company": "Orchard", "contact_name": "Cat", "cluster": "A", "blind": true,
+   "text": "Hi Cat, saw the CoS role. I built the operating foundation at a consumer AI company as the first ops hire: governed AI pipeline, lifecycle automation, support channel from zero. Would love to connect about what you're building."},
+  {"company": "Cormorant", "contact_name": "Marco", "cluster": "A", "blind": false,
+   "text": "Hi Marco, saw the Head of Ops role. I built the operating system at a consumer AI company as the first ops hire, including the product development process and a stage-gated launch system from zero. Would love to connect."}
+]

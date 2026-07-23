@@ -1,0 +1,67 @@
+{
+  "seed": false,
+  "_derived_from": "Anonymized demo content for the public branch. Employer names are replaced with sector descriptors and all monetary figures are redacted; the structure, voice, and operational metrics are representative. The private branch carries the real, verified library.",
+  "summary": "Strategy and operations leader who builds the infrastructure that makes CX organizations execute: pricing and packaging architecture, GTM launch governance, operating cadences, and the measurement systems that connect strategy to outcomes. Two-time first operations hire and CEO report, with production depth on the Claude API.",
+  "contact": {"links": [
+    {"label": "Portfolio", "url": "https://example.com"}
+  ]},
+  "canonical_blocks": {
+    "edtech": {
+      "company": "Consumer EdTech (B2C)", "role": "Head of Experience & Program Operations, first operations hire", "atomic": true, "claim": "gen",
+      "bullets": [
+        "Built product, pricing, delivery, and operating infrastructure from zero as the first operations hire, reporting to the CEO with five direct reports.",
+        "Diagnosed a 9-hop manual relay across 6 tools, wrote the engineering brief, and drove it to sprint, cutting onboarding from 48 hours to under 24 and manual touches from 12 to under 3.",
+        "Designed and shipped a production AI delivery pipeline on Claude API: intake architecture, prompt templates, source-grounded verification, and human review gates at a stable low per-output cost.",
+        "Priced a six-SKU ladder against real delivery workload, with cannibalization guardrails, upgrade credit mechanics, and a 50/50 Sales and CS commission split.",
+        "Stood up a stage-gated launch process (Signal, Design, Align, Pilot, Launch) with written Go/No-Go sign-off from Product, CS, Sales, and Finance.",
+        "Reached 97% retention, 8.14/10 helpfulness, and a 95% recommendation rate on a full KPI framework and operating cadence."
+      ]
+    },
+    "marketplace": {
+      "company": "B2B2C Marketplace", "role": "Founding CSM, two-sided platform", "atomic": true, "claim": "ops",
+      "bullets": [
+        "Owned 100+ multi-location operator accounts across the full lifecycle on a two-sided marketplace, from onboarding through renewal.",
+        "Sustained 2.8% churn across three consecutive quarters through structured operator enablement with value-based graduation criteria.",
+        "Moved meaningful additional weekly transaction volume onto operators' owned digital channels, pulling them off third-party delivery.",
+        "Ran biweekly Scrum with Product and Engineering in Jira: backlog refinement, acceptance criteria, and MVP scoping from field signals.",
+        "Owned an order-aggregation API integration end to end and ran a Twilio SMS beta as a test-and-learn input for Product."
+      ]
+    },
+    "restauranttech": {
+      "company": "Restaurant-tech / Fintech SaaS", "role": "Account Executive, quota-carrying", "atomic": true, "claim": "ops",
+      "bullets": [
+        "Closed a flagship deal and earned a company-wide Rising Star Award within the first six months as a quota-carrying AE.",
+        "Sold and implemented the full commerce and POS suite: cloud POS, online ordering, QR order-and-pay, reservations, loyalty, and reporting dashboards.",
+        "Consulted operators on PCI compliance and cash discounting, displacing incumbents with commission-free direct ordering."
+      ]
+    },
+    "hospitality": {
+      "company": "Craft distillery (DTC spirits)", "role": "Front of House Manager", "atomic": true, "claim": "none",
+      "bullets": [
+        "Ran a distillery tour program, tasting room, cocktail bar, membership program, and event venue under federal and state alcohol regulatory framework."
+      ]
+    }
+  },
+  "free_bullets": [
+    {"text": "Authored the PRD for the core product line: six personas, competitive benchmarking, phased rollout, and defined success metrics.", "clusters": ["A"], "claim": "ops"},
+    {"text": "Modeled a multi-scenario revenue plan tied to delivery economics and gross-margin sensitivity.", "clusters": ["A"], "claim": "ops"},
+    {"text": "Designed a CSM career ladder with two tiers and a weighted bonus scorecard across four KPI categories.", "clusters": ["B"], "claim": "ops"},
+    {"text": "Launched a support channel from zero in two weeks: information architecture, 25+ FAQ articles, a routing widget, and SLA tiers.", "clusters": ["B"], "claim": "ops"},
+    {"text": "Led a full MDM migration across 100+ accounts without losing a single account.", "clusters": ["B"], "claim": "ops"}
+  ],
+  "tools": [
+    "CRM/Support: HubSpot, Salesforce, Zendesk, Intercom, Retool, JustCall, Meraki MDM",
+    "AI & Automation: Claude API, Zapier, LangGraph, CrewAI, OpenAI Agents SDK, LangSmith, Pinecone, Twilio",
+    "Infra & Data: Heroku, Postgres, Redis, Cloudflare R2, Postmark, Power BI",
+    "Project: Asana, Monday, Notion, Jira, Confluence, Slack"
+  ],
+  "rules": {
+    "max_bullet_chars": 210,
+    "tools_lines": 4,
+    "marketplace_accounts": "100+ (never 120+)",
+    "relay_bullet_atomic": true,
+    "no_standalone_consultant": true,
+    "two_claims_separate": true,
+    "block_order": ["edtech", "marketplace", "restauranttech", "hospitality"]
+  }
+}

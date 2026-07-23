@@ -1,0 +1,25 @@
+{
+  "_comment": "Verified proof points. Each carries which two-claims bucket it belongs to. The pipeline proofs are the GENERATIVE-AI-in-production claim; they are never fused with the separate agentic/multi-agent claim. claim: 'gen' = generative AI in production, 'ops' = operating/CS infra, none = neutral. Monetary figures are redacted on the public branch.",
+  "proofs": {
+    "first_ops_hire": {"text": "first ops hire at a consumer AI company, built the full operating infrastructure from zero", "clusters": ["A", "B", "C"], "claim": "ops"},
+    "claude_pipeline": {"text": "production AI delivery pipeline with human approval gates", "clusters": ["A", "C"], "claim": "gen"},
+    "governed_pipeline": {"text": "governed AI production pipeline with human approval gates and audit logging", "clusters": ["A", "C"], "claim": "gen"},
+    "retention": {"text": "97% retention", "clusters": ["B"], "claim": "ops"},
+    "helpfulness": {"text": "8.14/10 helpfulness, 95% recommendation rate", "clusters": ["B", "C"], "claim": "ops"},
+    "onboarding": {"text": "onboarding cut from 48hrs to 12-24hrs, manual touches from 12 to under 3", "clusters": ["B", "C"], "claim": "ops"},
+    "complaints": {"text": "72% complaint reduction", "clusters": ["B"], "claim": "ops"},
+    "support_channel": {"text": "support channel launched from zero in two weeks", "clusters": ["B", "C"], "claim": "ops"},
+    "lifecycle": {"text": "13+ lifecycle automation workflows", "clusters": ["B", "C"], "claim": "ops"},
+    "operators": {"text": "100+ multi-location operator accounts on a two-sided marketplace", "clusters": ["A", "B"], "claim": "ops"},
+    "digital_volume": {"text": "meaningful additional weekly transaction volume on owned digital channels", "clusters": ["C"], "claim": "ops"},
+    "flagship_deal": {"text": "a flagship deal and a company-wide Rising Star Award within first six months", "clusters": ["B"], "claim": "ops"},
+    "hospitality": {"text": "hospitality background: tasting room, cocktail bar, tour program", "clusters": ["B"], "claim": "none"},
+    "pricing": {"text": "multi-tier pricing ladder designed from scratch", "clusters": ["A", "B"], "claim": "ops"},
+    "csm_ladder": {"text": "CSM career ladder, two tiers, weighted bonus scorecard", "clusters": ["B"], "claim": "ops"}
+  },
+  "cluster_lead": {
+    "A": ["first_ops_hire", "governed_pipeline", "claude_pipeline"],
+    "B": ["retention", "complaints", "onboarding", "support_channel", "csm_ladder"],
+    "C": ["governed_pipeline", "support_channel", "onboarding", "digital_volume"]
+  }
+}

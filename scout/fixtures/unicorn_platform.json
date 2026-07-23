@@ -1,0 +1,25 @@
+{
+  "company": "Cedar AI",
+  "role": "Unknown",
+  "stage": "Late Stage",
+  "headcount": 13000,
+  "domain": "Enterprise data + AI analytics platform",
+  "domain_fit": "weak",
+  "contact": {"name": "Unknown", "title": "Unknown", "seniority": "Unknown", "reachable": "Unknown"},
+  "founder_background": [],
+  "founding_signal": false,
+  "funding": {"last_round_usd": "Unknown", "valuation_usd": "Unknown", "frontier_ai_lab": false, "strong_backing": true},
+  "comp": {"base_min": "Unknown", "base_max": "Unknown", "ote_only": "Unknown"},
+  "location": "Unknown",
+  "source": "demo fixture (anonymized)",
+  "requirements": {
+    "years_required": "Unknown", "junior_language": "Unknown", "requires_mbb": "Unknown",
+    "requires_top20": "Unknown", "requires_named_cert": "Unknown", "healthcare_specific": false,
+    "dtc_consumer_health": false, "technical_bar": "Unknown"
+  },
+  "provenance": [
+    {"field": "headcount", "value": "~13,000 (late-stage unicorn)", "source_url": "https://example.com/companies/cedar-ai", "source_type": "crunchbase"},
+    {"field": "stage", "value": "pre-IPO, late stage", "source_url": "https://example.com/news/cedar-ai", "source_type": "news"},
+    {"field": "founder_background", "value": "no adverse affiliation found", "source_url": "https://example.com/org/cedar-ai", "source_type": "crunchbase"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__d57d502a-e35c-426d-8f6c-488c80675fc3__notion-fetch",
+      "mcp__d57d502a-e35c-426d-8f6c-488c80675fc3__notion-search",
+      "mcp__d57d502a-e35c-426d-8f6c-488c80675fc3__notion-query-data-sources",
+      "Bash(python3 tests/validate.py)",
+      "WebSearch",
+      "Bash(python3 tests/e2e.py)"
+    ]
+  }
+}

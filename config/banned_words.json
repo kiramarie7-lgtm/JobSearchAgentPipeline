@@ -1,0 +1,8 @@
+{
+  "_comment": "Canonical banned-word list. Used by QA Linter pass 1 and Outreach Architect banned-words scan. SPEC v2.1 section 2.2 / 4.4. Not used by the Skip-Rule Classifier; created here so the single source exists.",
+  "banned_words": [
+    "leverage", "seamless", "synergy", "empower", "robust", "straightforward",
+    "genuinely", "honestly", "passionate", "transformative", "cutting-edge",
+    "innovative", "spearheaded", "revolutionized", "transformed"
+  ]
+}

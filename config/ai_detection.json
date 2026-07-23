@@ -1,0 +1,6 @@
+{
+  "_comment": "Single source for the AI-detection gate (SPEC v2.2 section 2.4). The detector is pluggable; the default 'heuristic' scorer is a transparent stylometric stand-in, NOT a real commercial detector. Swap 'detector' + endpoint when a real one is wired. Bounded retry: max_rewrites attempts, then escalate to the gate with the score and flagged spans.",
+  "detector": "heuristic",
+  "threshold": 0.5,
+  "max_rewrites": 2
+}

@@ -1,0 +1,12 @@
+{
+  "_comment": "Master record of verified OPERATIONAL/QUALITY metrics. Pass 5 (accuracy-against-source) fails any draft that states one of these keywords with a number that does not match. Monetary figures (deal sizes, per-output cost, comp) are redacted on the public branch; only non-financial quality metrics remain.",
+  "metrics": {
+    "retention": "97%",
+    "complaint": "72%",
+    "helpfulness": "8.14",
+    "recommendation": "95%",
+    "manual touches": "under 3",
+    "churn": "2.8%",
+    "lifecycle": "13+"
+  }
+}

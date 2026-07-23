@@ -1,0 +1,12 @@
+{
+  "_comment": "Human-edited only. Allowlist hit = exempt from junior/headcount hard rules silently. See SPEC v2.1 section 1.5.",
+  "allowlist": [
+    "Anthropic",
+    "OpenAI"
+  ],
+  "numeric_fallback": {
+    "_comment": "Applies only when company is NOT on the allowlist. Tier-1 = genuine frontier AI lab only. Valuation/round-size were REMOVED as Tier-1 signals: e2e on a late-stage unicorn ($100B, ~13k staff) proved they wrongly exempt every unicorn from the headcount ceiling. Curate aspirational-name labs onto the allowlist by hand instead. A frontier-lab hit is surfaced to the gate as 'Tier-1 (auto-detected, confirm)'.",
+    "frontier_ai_lab": true,
+    "requires_non_junior_role": true
+  }
+}

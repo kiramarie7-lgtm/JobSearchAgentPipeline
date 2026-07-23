@@ -1,0 +1,8 @@
+[
+  {"company": "Northwind AI", "contact_name": "Sam", "subtype": "B1-intercept", "validated_against_gt": false,
+   "text": "Thanks for connecting, Sam. The reason I reached out: at consumer scale, advertiser operations and lifecycle is where revenue compounds or quietly leaks, and it tends to outgrow manual systems first. I built that layer at a consumer AI company as the first ops hire: onboarding automation, 13+ lifecycle workflows, 97% retention, 72% complaint reduction. For an advertiser base your size, that is renewals running themselves instead of your team chasing them. I also put real thought into the Advertiser Operations role I submitted. Happy to share my portfolio if relevant."},
+  {"company": "Vela Systems", "contact_name": "Priya", "subtype": "B1-intercept", "validated_against_gt": false,
+   "text": "Thanks for connecting, Priya. What drew me to Vela: as your AI support agents scale, the operating layer between them and the customer is where quality holds or slips, and it is the first thing to outgrow founder bandwidth. I was the first ops hire at a consumer AI company and built that layer from zero: a production AI pipeline with human approval gates, onboarding automation, 97% retention. For the CoS role, that is the operating system you would otherwise build by hand in year one. Happy to share my portfolio if relevant."},
+  {"company": "Northwind AI", "contact_name": "Sam", "subtype": "B2-nudge", "validated_against_gt": true,
+   "text": "Happy Monday, Sam. Floating this back up: let me know if you would like to see my portfolio, or if you have had a chance to look at the Advertiser Operations role I submitted."}
+]

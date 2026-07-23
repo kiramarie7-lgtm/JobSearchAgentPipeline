@@ -1,0 +1,10 @@
+{
+  "_comment": "Single source of truth for Skip-Rule Classifier numeric thresholds. SPEC v2.1 section 1. comp_floor_base_usd is an ILLUSTRATIVE placeholder on the public branch; the real personal comp floor is redacted.",
+  "comp_floor_base_usd": 150000,
+  "large_headcount_threshold": 200,
+  "hard_ceiling_headcount": 1000,
+  "confidence_threshold": 0.7,
+  "series_c_or_later_stages": ["Series C+", "Late Stage", "Growth"],
+  "interceptable_seniorities": ["founder", "c-suite", "vp", "director", "head", "lead", "hiring-manager", "hm"],
+  "_scale_model": "Validation run #2 decisions: no hard 200 cap. Large = headcount > large_threshold OR late stage. Large + reachable buyer (HM or above) or founding-signal -> APPLY. Large + explicitly not interceptable / no buyer -> SKIP. Large + unclear -> FLAG. Headcount > hard_ceiling -> SKIP unless founding-signal."
+}
